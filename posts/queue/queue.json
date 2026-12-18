@@ -1,0 +1,242 @@
+[
+ {
+  "n": 1,
+  "file": "posts/queue/01-tip.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/01-tip.jpg",
+  "kind": "tip",
+  "headline": "Plan tomorrow in two minutes, tonight.",
+  "about": "Type the three things that matter. Lasso puts each one on the right day."
+ },
+ {
+  "n": 2,
+  "file": "posts/queue/02-type.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/02-type.jpg",
+  "kind": "type",
+  "headline": "Just type it.",
+  "about": "dentist tuesday 3pm every 6 months"
+ },
+ {
+  "n": 3,
+  "file": "posts/queue/03-feature.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/03-feature.jpg",
+  "kind": "feature",
+  "headline": "Your whole day, at a glance.",
+  "about": "A dial that fills up as you check things off."
+ },
+ {
+  "n": 4,
+  "file": "posts/queue/04-quote.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/04-quote.jpg",
+  "kind": "quote",
+  "headline": "A calm list beats a long one.",
+  "about": "Lasso keeps today small enough to finish."
+ },
+ {
+  "n": 5,
+  "file": "posts/queue/05-feature.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/05-feature.jpg",
+  "kind": "feature",
+  "headline": "Start small. Stay with it.",
+  "about": "A focus timer that keeps you on one thing."
+ },
+ {
+  "n": 6,
+  "file": "posts/queue/06-type.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/06-type.jpg",
+  "kind": "type",
+  "headline": "Say it once. Done.",
+  "about": "pay rent on the 1st every month"
+ },
+ {
+  "n": 7,
+  "file": "posts/queue/07-tip.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/07-tip.jpg",
+  "kind": "tip",
+  "headline": "Put the hardest task before lunch.",
+  "about": "Pin it to the top of Today and start the timer."
+ },
+ {
+  "n": 8,
+  "file": "posts/queue/08-feature.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/08-feature.jpg",
+  "kind": "feature",
+  "headline": "Plan your week, not just your day.",
+  "about": "See every day side by side and move things to a lighter one."
+ },
+ {
+  "n": 9,
+  "file": "posts/queue/09-quote.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/09-quote.jpg",
+  "kind": "quote",
+  "headline": "Done is the best feeling on your list.",
+  "about": "Check it off and watch today's dial fill up."
+ },
+ {
+  "n": 10,
+  "file": "posts/queue/10-feature.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/10-feature.jpg",
+  "kind": "feature",
+  "headline": "Every class, every room, one list.",
+  "about": "Classes, rooms and homework in one calm place."
+ },
+ {
+  "n": 11,
+  "file": "posts/queue/11-type.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/11-type.jpg",
+  "kind": "type",
+  "headline": "Your week, typed in seconds.",
+  "about": "gym monday wednesday friday 6am"
+ },
+ {
+  "n": 12,
+  "file": "posts/queue/12-tip.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/12-tip.jpg",
+  "kind": "tip",
+  "headline": "Write it down before it slips.",
+  "about": "Open Lasso, type it, close it. Ten seconds."
+ },
+ {
+  "n": 13,
+  "file": "posts/queue/13-feature.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/13-feature.jpg",
+  "kind": "feature",
+  "headline": "Groceries, sorted by store.",
+  "about": "One list per store. Walk the aisles once and head home."
+ },
+ {
+  "n": 14,
+  "file": "posts/queue/14-quote.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/14-quote.jpg",
+  "kind": "quote",
+  "headline": "Less juggling. More done.",
+  "about": "Tasks, bills, classes and trips in one place."
+ },
+ {
+  "n": 15,
+  "file": "posts/queue/15-feature.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/15-feature.jpg",
+  "kind": "feature",
+  "headline": "Focus, right on your Lock Screen.",
+  "about": "See the timer without opening your phone."
+ },
+ {
+  "n": 16,
+  "file": "posts/queue/16-type.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/16-type.jpg",
+  "kind": "type",
+  "headline": "Plans, without the planning.",
+  "about": "call mom sunday evening"
+ },
+ {
+  "n": 17,
+  "file": "posts/queue/17-tip.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/17-tip.jpg",
+  "kind": "tip",
+  "headline": "Batch your errands.",
+  "about": "Group them by store in Lasso and do them in one trip."
+ },
+ {
+  "n": 18,
+  "file": "posts/queue/18-feature.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/18-feature.jpg",
+  "kind": "feature",
+  "headline": "What's next, on your Home Screen.",
+  "about": "Widgets show your next task and today's progress."
+ },
+ {
+  "n": 19,
+  "file": "posts/queue/19-quote.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/19-quote.jpg",
+  "kind": "quote",
+  "headline": "Your brain is for ideas, not for holding them.",
+  "about": "Let Lasso remember the rest."
+ },
+ {
+  "n": 20,
+  "file": "posts/queue/20-type.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/20-type.jpg",
+  "kind": "type",
+  "headline": "Bills that remind themselves.",
+  "about": "phone bill 15th every month"
+ },
+ {
+  "n": 21,
+  "file": "posts/queue/21-tip.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/21-tip.jpg",
+  "kind": "tip",
+  "headline": "Sunday night, plan the week.",
+  "about": "Five minutes in the week view saves the whole week."
+ },
+ {
+  "n": 22,
+  "file": "posts/queue/22-feature.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/22-feature.jpg",
+  "kind": "feature",
+  "headline": "Start the day with a clear head.",
+  "about": "Today shows only what matters right now."
+ },
+ {
+  "n": 23,
+  "file": "posts/queue/23-quote.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/23-quote.jpg",
+  "kind": "quote",
+  "headline": "Small steps still count.",
+  "about": "Every check fills the dial a little more."
+ },
+ {
+  "n": 24,
+  "file": "posts/queue/24-type.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/24-type.jpg",
+  "kind": "type",
+  "headline": "Trips, packed and planned.",
+  "about": "pack for chicago friday"
+ },
+ {
+  "n": 25,
+  "file": "posts/queue/25-tip.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/25-tip.jpg",
+  "kind": "tip",
+  "headline": "Pick one thing. Start the timer.",
+  "about": "Twenty-five minutes on one task beats a day of switching."
+ },
+ {
+  "n": 26,
+  "file": "posts/queue/26-feature.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/26-feature.jpg",
+  "kind": "feature",
+  "headline": "Homework, sorted by class.",
+  "about": "Know what's due and where, before it's due."
+ },
+ {
+  "n": 27,
+  "file": "posts/queue/27-quote.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/27-quote.jpg",
+  "kind": "quote",
+  "headline": "Clear list, clear head.",
+  "about": "Lasso, the calm to-do list for iPhone."
+ },
+ {
+  "n": 28,
+  "file": "posts/queue/28-type.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/28-type.jpg",
+  "kind": "type",
+  "headline": "Remembers, so you don't have to.",
+  "about": "water plants every 3 days"
+ },
+ {
+  "n": 29,
+  "file": "posts/queue/29-tip.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/29-tip.jpg",
+  "kind": "tip",
+  "headline": "End the day with a 1-minute reset.",
+  "about": "Move what's left to tomorrow and close the app."
+ },
+ {
+  "n": 30,
+  "file": "posts/queue/30-feature.jpg",
+  "url": "https://raw.githubusercontent.com/Esa43435/lasso-posts/main/posts/queue/30-feature.jpg",
+  "kind": "feature",
+  "headline": "Your week, without the overwhelm.",
+  "about": "Drag tasks to a lighter day in one move."
+ }
+]
